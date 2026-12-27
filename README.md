@@ -3,14 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" width="100%" alt="Agent 工具权限分级 · 上下文工程 · 证据校验 · 可复算评测">
+  <img src="assets/tagline.svg" width="100%" alt="Agent 工具权限分级 · 上下文工程 · 证据校验 · 可复算评测">
 </p>
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-15798789453@163.com-2458b8?style=flat-square&logo=maildotru)](mailto:15798789453@163.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Phoenix--svg12-151515?style=flat-square&logo=github)](https://github.com/Phoenix-svg12)
-[![Profile views](https://komarev.com/ghpvc/?username=Phoenix-svg12&style=flat-square&color=2458b8&label=Profile%20views)](https://github.com/Phoenix-svg12)
+[![Email](https://img.shields.io/badge/Email-15798789453@163.com-05c8a8?style=flat-square&logo=maildotru&logoColor=1b2a49&labelColor=05c8a8)](mailto:15798789453@163.com) [![GitHub](https://img.shields.io/badge/GitHub-Phoenix--svg12-ffd23f?style=flat-square&logo=github&logoColor=1b2a49&labelColor=ffd23f)](https://github.com/Phoenix-svg12) [![Profile views](https://komarev.com/ghpvc/?username=Phoenix-svg12&style=flat-square&color=1b2a49&labelColor=1b2a49&label=Profile%20views)](https://github.com/Phoenix-svg12)
 
 </div>
 
@@ -69,28 +67,15 @@
 
 **语言与后端**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-e92063?style=flat-square&logo=pydantic&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-e92063?style=flat-square&logo=pydantic&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003b57?style=flat-square&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white)
 
 **前端**
 
-![Vue 3](https://img.shields.io/badge/Vue%203-42b883?style=flat-square&logo=vuedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white)
-![SSE](https://img.shields.io/badge/SSE-2458b8?style=flat-square&logo=serverless&logoColor=white)
+![Vue 3](https://img.shields.io/badge/Vue%203-42b883?style=flat-square&logo=vuedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white) ![SSE](https://img.shields.io/badge/SSE-2458b8?style=flat-square&logo=serverless&logoColor=white)
 
 **工程与测试**
 
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6e9f18?style=flat-square&logo=vitest&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0a9edc?style=flat-square&logo=pytest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2ead33?style=flat-square&logo=playwright&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3e67b1?style=flat-square&logo=zod&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6e9f18?style=flat-square&logo=vitest&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0a9edc?style=flat-square&logo=pytest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2ead33?style=flat-square&logo=playwright&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3e67b1?style=flat-square&logo=zod&logoColor=white)
 
 ---
 
