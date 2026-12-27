@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="工程关键词：Agent 工具权限分级 L1–L4、路径沙箱与命令解析、跨语言调用契约与鉴权字段隔离、重试 / 幂等 / 熔断、上下文截断与跨压缩证据索引、三层证据校验（来源白名单 / 行位置 / SHA-256）、任务状态机与人工确认、工具终态 JSONL 日志、隔离评测与离线复算">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+    .bg { fill: #f4ecd8; stroke: #1b2a49; stroke-width: 2.5; }
+    .shadow { fill: #1b2a49; }
+    .pill { stroke: #1b2a49; stroke-width: 2.5; }
+    .y { fill: #ffd23f; } .c { fill: #05c8a8; } .w { fill: #ffffff; }
+    .text { fill: #1b2a49; }
+  </style>
+
+  <rect x="1.25" y="1.25" width="1197.5" height="237.5" rx="18" class="bg"/>
+
+  <rect x="31" y="43" width="300" height="44" rx="22" class="shadow"/>
+  <rect x="28" y="40" width="300" height="44" rx="22" class="pill y"/>
+  <text x="178" y="69" class="sans text" font-size="20" font-weight="700" text-anchor="middle">Agent 工具权限分级 L1–L4</text>
+
+  <rect x="347" y="43" width="238" height="44" rx="22" class="shadow"/>
+  <rect x="344" y="40" width="238" height="44" rx="22" class="pill y"/>
+  <text x="463" y="69" class="sans text" font-size="20" font-weight="700" text-anchor="middle">路径沙箱与命令解析</text>
+
+  <rect x="601" y="43" width="338" height="44" rx="22" class="shadow"/>
+  <rect x="598" y="40" width="338" height="44" rx="22" class="pill y"/>
+  <text x="767" y="69" class="sans text" font-size="20" font-weight="700" text-anchor="middle">跨语言调用契约与鉴权字段隔离</text>
+
+  <rect x="31" y="101" width="238" height="44" rx="22" class="shadow"/>
+  <rect x="28" y="98" width="238" height="44" rx="22" class="pill c"/>
+  <text x="147" y="127" class="sans text" font-size="20" font-weight="700" text-anchor="middle">重试 / 幂等 / 熔断</text>
+
+  <rect x="285" y="101" width="318" height="44" rx="22" class="shadow"/>
+  <rect x="282" y="98" width="318" height="44" rx="22" class="pill c"/>
+  <text x="441" y="127" class="sans text" font-size="20" font-weight="700" text-anchor="middle">上下文截断与跨压缩证据索引</text>
+
+  <rect x="619" y="101" width="515" height="44" rx="22" class="shadow"/>
+  <rect x="616" y="98" width="515" height="44" rx="22" class="pill c"/>
+  <text x="873" y="127" class="sans text" font-size="20" font-weight="700" text-anchor="middle">三层证据校验（来源白名单 / 行位置 / SHA-256）</text>
+
+  <rect x="31" y="159" width="258" height="44" rx="22" class="shadow"/>
+  <rect x="28" y="156" width="258" height="44" rx="22" class="pill w"/>
+  <text x="157" y="185" class="sans text" font-size="20" font-weight="700" text-anchor="middle">任务状态机与人工确认</text>
+
+  <rect x="305" y="159" width="245" height="44" rx="22" class="shadow"/>
+  <rect x="302" y="156" width="245" height="44" rx="22" class="pill w"/>
+  <text x="424" y="185" class="sans text" font-size="20" font-weight="700" text-anchor="middle">工具终态 JSONL 日志</text>
+
+  <rect x="566" y="159" width="238" height="44" rx="22" class="shadow"/>
+  <rect x="563" y="156" width="238" height="44" rx="22" class="pill w"/>
+  <text x="682" y="185" class="sans text" font-size="20" font-weight="700" text-anchor="middle">隔离评测与离线复算</text>
+</svg>
